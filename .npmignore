@@ -1,0 +1,5 @@
+!dist
+
+src
+.env
+node_modules

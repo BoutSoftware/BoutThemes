@@ -17,6 +17,7 @@ export const ThemeProvider = ({ children, useSystemTheme = false, defaultTheme =
   const toggleTheme = () => {
     const newTheme = theme === 'light' ? 'dark' : 'light';
     setTheme(newTheme);
+    localStorage.setItem('theme', newTheme);
   };
 
   useEffect(() => {
@@ -28,7 +29,6 @@ export const ThemeProvider = ({ children, useSystemTheme = false, defaultTheme =
   }, []);
 
   useEffect(() => {
-    localStorage.setItem('theme', theme);
     document.documentElement.classList.remove("light", "dark");
     document.documentElement.classList.add(theme);
   }, [theme]);

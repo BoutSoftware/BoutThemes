@@ -1,6 +1,6 @@
 {
   "name": "bout-themes",
-  "version": "1.0.1",
+  "version": "1.0.6",
   "description": "Lib for components that will allow to customize an environment that adapts to every device. Theme, Language, etc.",
   "main": "./dist/index.js",
   "scripts": {
