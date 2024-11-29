@@ -1,3 +1,5 @@
+"use client";
+
 import React, { createContext, useState, ReactNode, useEffect } from 'react';
 
 type Theme = 'light' | 'dark';
@@ -68,3 +70,5 @@ const ThemeScript = ({ useSystemTheme = false, defaultTheme = 'light' }: { useSy
     />
   );
 };
+
+export const useTheme = () => React.useContext(ThemeContext);

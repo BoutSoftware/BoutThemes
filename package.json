@@ -1,11 +1,12 @@
 {
   "name": "bout-themes",
-  "version": "1.0.6",
+  "version": "1.0.9",
   "description": "Lib for components that will allow to customize an environment that adapts to every device. Theme, Language, etc.",
   "main": "./dist/index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "tsc"
+    "build": "tsc",
+    "prepublish": "npm run build"
   },
   "keywords": [
     "React",
