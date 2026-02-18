@@ -1,12 +1,13 @@
 {
   "name": "bout-themes",
-  "version": "1.0.9",
+  "version": "1.2.1",
   "description": "Lib for components that will allow to customize an environment that adapts to every device. Theme, Language, etc.",
   "main": "./dist/index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "build": "tsc",
-    "prepublish": "npm run build"
+    "prepublish": "npm run build",
+    "publish": "npm run prepublish && npm publish"
   },
   "keywords": [
     "React",
@@ -15,6 +16,10 @@
   ],
   "author": "Javier Zamudio, Bout",
   "license": "ISC",
+  "exports": {
+    ".": "./dist/index.js",
+    "./language": "./dist/language/index.js"
+  },
   "dependencies": {
     "react": "^18.3.1"
   },
